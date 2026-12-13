@@ -51,7 +51,8 @@ public class gradeRecordingSystem{
         System.out.println("-----------------------------------------------------");
 
         for (int i = 0; i < 6; i++){
-            System.out.printf("| %10-s | %-10s | %-10s | %-10s |%n" , names[i], grades[i], grades[i].getAverage(), grades[i].getRemarks());
+            int grade = grades[i];
+            System.out.printf("| %-10s | %-10s | %-10s | %-10s |%n" , names[i], grade, getAverage(grades), getRemarks(grade));
         }
      
         
